@@ -1,2 +1,368 @@
-// Placeholder to allow defining custom styles that override everything else.
-// (Use `_sass/minima/custom-variables.scss` to override variable defaults)
+// ============================================================
+// Modern design overrides
+// ============================================================
+
+// --- Global ---
+
+body {
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.3px;
+}
+
+a {
+  text-decoration: none;
+  transition: color 0.15s ease;
+
+  &:hover {
+    text-decoration: none;
+    color: #1e40af;
+  }
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+}
+
+// --- Header ---
+
+.site-header {
+  border-top: 3px solid #2563eb;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  padding: 0;
+}
+
+.site-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+
+  &, &:visited {
+    color: #111827;
+  }
+
+  &:hover {
+    color: #2563eb;
+    text-decoration: none;
+  }
+}
+
+.site-nav {
+  border: none;
+  background: transparent;
+
+  .page-link {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: #374151;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background-color 0.15s, color 0.15s;
+
+    &:hover {
+      background-color: #f3f4f6;
+      color: #111827;
+      text-decoration: none;
+    }
+  }
+
+  @media screen and (min-width: $on-medium) {
+    .page-link:not(:last-child) {
+      margin-right: 4px;
+    }
+  }
+}
+
+// --- Page content ---
+
+.page-content {
+  padding: $spacing-unit * 1.5 0;
+}
+
+// --- Post list (home) ---
+
+.post-list {
+  margin-left: 0;
+  list-style: none;
+
+  > li {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+
+    &:hover {
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.1);
+      border-color: #2563eb;
+      transform: translateY(-2px);
+    }
+  }
+}
+
+.post-meta {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #6b7280;
+  letter-spacing: 0.01em;
+}
+
+.post-link {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.45;
+  margin-top: 4px;
+  display: block;
+
+  &:hover {
+    color: #2563eb;
+  }
+}
+
+// --- Post page ---
+
+.post-header {
+  margin-bottom: $spacing-unit;
+  padding-bottom: $spacing-unit * 0.75;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.post-title {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1.3;
+  color: #111827;
+}
+
+.post-content {
+  line-height: 1.8;
+
+  h2 {
+    font-weight: 700;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e5e7eb;
+    margin-top: $spacing-unit * 1.5;
+  }
+
+  h3 {
+    font-weight: 700;
+    margin-top: $spacing-unit;
+  }
+
+  h4, h5, h6 {
+    font-weight: 600;
+  }
+
+  a {
+    color: #2563eb;
+    text-decoration: underline;
+    text-decoration-color: #bfdbfe;
+    text-underline-offset: 2px;
+    transition: text-decoration-color 0.15s;
+
+    &:hover {
+      text-decoration-color: #2563eb;
+    }
+  }
+
+  p {
+    margin-bottom: 1.25rem;
+  }
+
+  ul, ol {
+    margin-bottom: 1.25rem;
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    margin: 1.5rem auto;
+    border-radius: 8px;
+  }
+}
+
+// --- Blockquote ---
+
+blockquote {
+  background: #f8faff;
+  border-left: 4px solid #2563eb;
+  border-radius: 0 8px 8px 0;
+  padding: 14px 20px;
+  color: #374151;
+  font-style: normal;
+  margin: 1.5rem 0;
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+// --- Code ---
+
+pre, code {
+  font-family: $code-font-family;
+  border-radius: 6px;
+}
+
+code {
+  font-size: 0.875em;
+  background: #f3f4f6;
+  color: #c0392b;
+  border: 1px solid #e5e7eb;
+  padding: 2px 6px;
+}
+
+pre {
+  background: #f6f8fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 18px 22px;
+  overflow-x: auto;
+
+  > code {
+    background: transparent;
+    color: inherit;
+    border: none;
+    padding: 0;
+    font-size: 0.9em;
+  }
+}
+
+.highlight {
+  border-radius: 8px;
+  background: #f6f8fa;
+  border: 1px solid #e5e7eb;
+
+  .highlighter-rouge & {
+    background: #f6f8fa;
+  }
+}
+
+// --- Tables ---
+
+table {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+
+  th {
+    background: #f3f4f6;
+    font-weight: 600;
+    color: #374151;
+  }
+
+  tr:nth-child(even) {
+    background: #f9fafb;
+  }
+}
+
+// --- Footer ---
+
+.site-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+  padding: $spacing-unit * 1.25 0;
+  margin-top: $spacing-unit;
+
+  .footer-col-wrapper,
+  .social-links {
+    color: #6b7280;
+  }
+
+  a {
+    color: #374151;
+    transition: color 0.15s;
+
+    &:hover {
+      color: #2563eb;
+    }
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: #6b7280;
+  }
+}
+
+.feed-subscribe a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+}
+
+// --- Social media list ---
+
+.social-media-list {
+  li a {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    transition: border-color 0.15s, background-color 0.15s;
+
+    &:hover {
+      border-color: #2563eb;
+      background-color: #eff6ff;
+    }
+  }
+}
+
+// --- Pagination ---
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: $spacing-unit;
+
+  li {
+    float: none;
+    margin: 0;
+
+    a, div {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 8px 18px;
+      font-weight: 500;
+      font-size: 0.9375rem;
+      min-width: 44px;
+    }
+
+    a {
+      color: #374151;
+      transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+
+      &:hover {
+        background-color: #2563eb;
+        border-color: #2563eb;
+        color: #ffffff;
+        text-decoration: none;
+      }
+    }
+
+    .current-page {
+      background: #2563eb;
+      border-color: #2563eb;
+      color: #ffffff;
+    }
+
+    .pager-edge {
+      color: #d1d5db;
+      border: 1px dashed #d1d5db;
+    }
+  }
+}

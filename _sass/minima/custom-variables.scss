@@ -1,1 +1,31 @@
-// Placeholder to allow overriding predefined variables smoothly.
+// Typography
+$base-font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+$base-font-size:   16px;
+$base-font-weight: 400;
+$base-line-height: 1.75;
+$content-width:    900px;
+
+// Color palette
+$brand-color:           #6b7280;
+$brand-color-light:     #e5e7eb;
+$brand-color-dark:      #374151;
+
+$site-title-color:      #111827;
+
+$text-color:            #111827;
+$background-color:      #ffffff;
+$code-background-color: #f6f8fa;
+
+$link-base-color:       #2563eb;
+$link-visited-color:    #1d4ed8;
+$link-hover-color:      #1e40af;
+
+$border-color-01:       #e5e7eb;
+$border-color-02:       #d1d5db;
+$border-color-03:       #2563eb;
+
+$table-text-color:      #374151;
+$table-zebra-color:     #f9fafb;
+$table-header-bg-color: #f3f4f6;
+$table-header-border:   #d1d5db;
+$table-border-color:    #e5e7eb;
